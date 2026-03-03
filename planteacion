@@ -1,0 +1,5 @@
+carreras y atletas:
+set set
+1 a 1 present opcionalidad
+1 to many en corredor y puntos de control, ya que un corredor peude ganar varios puntos de control
+n a m con porpiedad: tiempo carrera corredor y calve compuesta
